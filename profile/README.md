@@ -4,7 +4,7 @@ A real-time sports data API for developers: live scores, fixtures, lineups,
 statistics and standings for **25 sports** in one JSON contract, keyed by stable
 ids, over REST, a WebSocket and webhooks.
 
-> **Live.** The API answers today. Get a free key (1,000 requests a day, no card)
+> **Live.** The API answers today. Get a free key (100 requests a day, no card)
 > at [datasportsapi.com](https://datasportsapi.com/signup/).
 
 | | |
@@ -19,13 +19,15 @@ ids, over REST, a WebSocket and webhooks.
 
 | Language | Package | Status |
 |---|---|---|
-| TypeScript / JavaScript | [`datasportsapi` on npm](https://www.npmjs.com/package/datasportsapi) ([source](https://github.com/datasportsapi/datasportsapi-js)) | 0.0.x minimal client (one authenticated `get()`); the typed SDK comes with 0.1 |
-| Python | [`datasportsapi` on PyPI](https://pypi.org/project/datasportsapi/) ([source](https://github.com/datasportsapi/datasportsapi-python)) | 0.0.x minimal client (one authenticated `get()`); the typed SDK comes with 0.1 |
-| Go | [`github.com/datasportsapi/datasportsapi-go`](https://github.com/datasportsapi/datasportsapi-go) | in development, with 0.1 |
-| Command line | `dsa` | in development, with 0.1 |
+| TypeScript / JavaScript | [`datasportsapi` on npm](https://www.npmjs.com/package/datasportsapi) ([source](https://github.com/datasportsapi/datasportsapi-js)) | released: a typed method per endpoint, retries, paging, live stream |
+| Python | [`datasportsapi` on PyPI](https://pypi.org/project/datasportsapi/) ([source](https://github.com/datasportsapi/datasportsapi-python)) | released: sync and asyncio, typed answers, paging, live stream |
+| Go | [`github.com/datasportsapi/datasportsapi-go`](https://pkg.go.dev/github.com/datasportsapi/datasportsapi-go) ([source](https://github.com/datasportsapi/datasportsapi-go)) | released: typed structs, iterators, live stream |
+| Command line | `dsa` | in development |
 
-Until the typed SDKs land, any HTTP client works: send `Authorization: Bearer <your key>`
-to `https://api.datasportsapi.com/v2/...` and read the `{ data, meta }` envelope.
+Every client is generated from the [OpenAPI document](https://github.com/datasportsapi/openapi)
+and has no runtime dependencies. Any other HTTP client works too: send
+`Authorization: Bearer <your key>` to `https://api.datasportsapi.com/v2/...` and read the
+`{ data, meta }` envelope.
 
 ## Contact
 
