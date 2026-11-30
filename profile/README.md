@@ -32,4 +32,4 @@ and has no runtime dependencies. Any other HTTP client works too: send
 
 ## Contact
 
-[hello@datasportsapi.com](mailto:hello@datasportsapi.com) · [Discord](https://datasportsapi.com/discord) · [datasportsapi.com](https://datasportsapi.com)
+[info@datasportsapi.com](mailto:info@datasportsapi.com) · [Discord](https://datasportsapi.com/discord) · [datasportsapi.com](https://datasportsapi.com)
