@@ -4,8 +4,8 @@ A real-time sports data API for developers: live scores, fixtures, lineups,
 statistics and standings for **25 sports** in one JSON contract, keyed by stable
 ids, over REST, a WebSocket and webhooks.
 
-> **Live.** The API answers today. Get a free key (100 requests a day, no card)
-> at [datasportsapi.com](https://datasportsapi.com/signup/).
+> **Live.** The API answers today. Start a 3-day free trial (500 requests a day,
+> no card) at [datasportsapi.com](https://datasportsapi.com/signup/).
 
 | | |
 |---|---|
@@ -13,7 +13,7 @@ ids, over REST, a WebSocket and webhooks.
 | Docs | [datasportsapi.com/docs](https://datasportsapi.com/docs/) |
 | OpenAPI 3.1 | [openapi.json](https://datasportsapi.com/openapi.json) ([repo](https://github.com/datasportsapi/openapi)) |
 | For AI assistants | [llms.txt](https://datasportsapi.com/llms.txt) |
-| Pricing | [Free to Enterprise](https://datasportsapi.com/pricing/) |
+| Pricing | [Free trial to Enterprise](https://datasportsapi.com/pricing/) |
 | Community | [Developer Discord](https://datasportsapi.com/discord): help, API feedback, showcase |
 
 ## Clients
