@@ -1,8 +1,8 @@
 # DataSportsAPI
 
 A real-time sports data API for developers: live scores, fixtures, lineups,
-statistics and standings for **25 sports** in one JSON contract, keyed by stable
-ids, over REST, a WebSocket and webhooks.
+statistics and standings for **25 sports** and 24,000+ competitions in one JSON
+contract, keyed by stable ids, over REST, a WebSocket, webhooks and an MCP server.
 
 > **Live.** The API answers today. Start a 3-day free trial (500 requests a day,
 > no card) at [datasportsapi.com](https://datasportsapi.com/signup/).
@@ -12,6 +12,7 @@ ids, over REST, a WebSocket and webhooks.
 | Website | [datasportsapi.com](https://datasportsapi.com) |
 | Docs | [datasportsapi.com/docs](https://datasportsapi.com/docs/) |
 | OpenAPI 3.1 | [openapi.json](https://datasportsapi.com/openapi.json) ([repo](https://github.com/datasportsapi/openapi)) |
+| MCP server | Claude and ChatGPT: sign in at `https://datasportsapi.com/mcp`; Cursor, VS Code, Claude Code: `https://mcp.datasportsapi.com/` with your key ([setup](https://datasportsapi.com/docs/mcp/)) |
 | For AI assistants | [llms.txt](https://datasportsapi.com/llms.txt) |
 | Pricing | [Free trial to Enterprise](https://datasportsapi.com/pricing/) |
 | Community | [Developer Discord](https://datasportsapi.com/discord): help, API feedback, showcase |
