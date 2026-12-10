@@ -5,7 +5,7 @@ line-ups, match stats and league tables across **25 sports** and 24,000+
 competitions, all in one JSON shape with stable ids, served over REST, a
 WebSocket, webhooks and an MCP server.
 
-> **Live.** The API answers today. Start a 3-day free trial (500 requests a day,
+> **Live.** The API answers today. Start a 3-day free trial (100 requests in total,
 > no card) at [datasportsapi.com](https://datasportsapi.com/signup/).
 
 | | |
